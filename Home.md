@@ -13,6 +13,11 @@ Let's start this wiki with a list of software and hardware projects. Add yours h
 # BASIC
 [Lee Davison's Enhanced BASIC](https://github.com/picocomputer/ehbasic)
 
+The classic "BASIC Computer Games" will run on EhBASIC if you change all occurrences of RND(1) to RND(0).
+
+[BASIC Computer Games](http://www.vintage-basic.net/games.html)<br/>
+[More BASIC Computer Games](https://www.roug.org/retrocomputing/languages/basic/morebasicgames)<br/>
+
 * [Loading EhBASIC into ROM](https://github.com/orgs/picocomputer/discussions/69#discussioncomment-7984573)
 * [Adding graphics to EhBASIC](https://github.com/picocomputer/ehbasic/issues/2#issuecomment-1868562547)
 * [EhBASIC with Graphics ROM file (protoype) ](https://github.com/orgs/picocomputer/discussions/69#discussioncomment-7984450)
