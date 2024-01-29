@@ -19,8 +19,8 @@ The classic "BASIC Computer Games" will run on EhBASIC if you change all occurre
 [More BASIC Computer Games](https://www.roug.org/retrocomputing/languages/basic/morebasicgames)<br/>
 
 * [Loading EhBASIC into ROM](https://github.com/orgs/picocomputer/discussions/69#discussioncomment-7984573)
-* [Adding graphics to EhBASIC](https://github.com/picocomputer/ehbasic/issues/2#issuecomment-1868562547)
-* [EhBASIC with Graphics ROM file (protoype) ](https://github.com/orgs/picocomputer/discussions/69#discussioncomment-7984450)
+* [Basics of BASIC](https://www.youtube.com/watch?v=Y3_pkzlLjtk&t=8s) (instructional video on picocomputer's BASIC)
+* [Adding graphics with EhBASIC+ Graphics ROM file (protoype)](https://github.com/picocomputer/ehbasic-plus/releases)
 
 
 # Utilities and Techniques
