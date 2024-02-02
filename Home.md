@@ -25,7 +25,7 @@ The classic "BASIC Computer Games" will run on EhBASIC if you change all occurre
 
 # Utilities and Techniques
 [Wozmon](https://github.com/orgs/picocomputer/discussions/48)
-
+[SMon](https://github.com/orgs/picocomputer/discussions/78)
 
 # Cases
 [3D printed case](https://github.com/orgs/picocomputer/discussions/50)
