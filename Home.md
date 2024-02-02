@@ -24,9 +24,9 @@ The classic "BASIC Computer Games" will run on EhBASIC if you change all occurre
 
 
 # Utilities and Techniques
-[Wozmon](https://github.com/orgs/picocomputer/discussions/48)
+[Wozmon](https://github.com/orgs/picocomputer/discussions/48) is what the Apple 1 came with.
 
-[SMon](https://github.com/orgs/picocomputer/discussions/78)
+[SMON](https://github.com/orgs/picocomputer/discussions/78) is a full blown monitor with memory dumps, assembler and disassembler and most important single step debugging.
 
 # Cases
 [3D printed case](https://github.com/orgs/picocomputer/discussions/50)
