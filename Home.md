@@ -32,6 +32,8 @@ The classic "BASIC Computer Games" will run on EhBASIC if you change all occurre
 
 [SMON](https://github.com/orgs/picocomputer/discussions/78) is a full blown monitor with memory dumps, assembler and disassembler and most important single step debugging.
 
+[Example RP6502-Shell](https://github.com/orgs/picocomputer/discussions/91) - a basic shell coded in c that can call a list of func(int argc, char *argv[]) style functions.
+
 # Cases
 [3D printed case](https://github.com/orgs/picocomputer/discussions/50)
 
