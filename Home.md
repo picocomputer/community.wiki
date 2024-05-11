@@ -9,7 +9,7 @@ Let's start this wiki with a list of software and hardware projects. Add yours h
 
 [Colossal Cave Adventure](https://github.com/picocomputer/adventure)
 
-[I made some Sliding Block Puzzle games](github.com/orgs/picocomputer/discussions/100)
+[I made some Sliding Block Puzzle games](https://github.com/orgs/picocomputer/discussions/100)
 
 # BASIC
 [Lee Davison's Enhanced BASIC](https://github.com/picocomputer/ehbasic)
