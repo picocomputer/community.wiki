@@ -3,13 +3,16 @@ Welcome to the community wiki!
 Let's start this wiki with a list of software and hardware projects. Add yours here.
 
 # Games
-[I wrote a Galaxian clone](https://github.com/orgs/picocomputer/discussions/66)
+[Galaxian clone](https://github.com/orgs/picocomputer/discussions/66)
 
-[I wrote a Tetris clone](https://github.com/orgs/picocomputer/discussions/54)
+[Tetris clone](https://github.com/orgs/picocomputer/discussions/54)
 
 [Colossal Cave Adventure](https://github.com/picocomputer/adventure)
 
-[I made some Sliding Block Puzzle games](https://github.com/orgs/picocomputer/discussions/100)
+[Sliding Block Puzzle games](https://github.com/orgs/picocomputer/discussions/100)
+
+# Applications
+[ASCII text editor for the RP6502](https://github.com/orgs/picocomputer/discussions/96)
 
 # BASIC
 [Lee Davison's Enhanced BASIC](https://github.com/picocomputer/ehbasic)
