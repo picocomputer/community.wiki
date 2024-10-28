@@ -13,6 +13,10 @@ Let's start this wiki with a list of software and hardware projects. Add yours h
 
 [Sliding Block Puzzle games](https://github.com/orgs/picocomputer/discussions/100)
 
+[Game of Life](https://github.com/grakoczy/picocomputer-game-of-life)
+
+[Space Raiders - tribute to Space Invaders](https://github.com/marklinebaugh/RP6502-Space-Raiders)
+
 # Applications
 [TE - ASCII Text Editor for the RP6502](https://github.com/orgs/picocomputer/discussions/96)
 
