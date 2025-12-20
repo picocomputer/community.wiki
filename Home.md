@@ -17,6 +17,10 @@ Let's start this wiki with a list of software and hardware projects. Add yours h
 
 [Space Raiders - tribute to Space Invaders](https://github.com/marklinebaugh/RP6502-Space-Raiders)
 
+[RP Mega Super Fighter](https://github.com/orgs/picocomputer/discussions/158)  - 2D Space Shooter
+
+[Mega Chopper](https://github.com/orgs/picocomputer/discussions/160) - Choplifter variant
+
 # Applications
 [TE - ASCII Text Editor for the RP6502](https://github.com/orgs/picocomputer/discussions/96)
 
@@ -41,6 +45,8 @@ The classic "BASIC Computer Games" will run on EhBASIC if you change all occurre
 [Example RP6502-Shell](https://github.com/orgs/picocomputer/discussions/91) - a basic shell coded in c that can call a list of func(int argc, char *argv[]) style functions.
 
 [Parallax scrolling example](https://github.com/netzerohero/paralax)
+
+[Home Monitor - RSS feed display](https://github.com/orgs/picocomputer/discussions/159) - using AT commands to pull http requests.
 
 **Game of Life** is an excellent basis for studying the Picocomputer's graphics, code optimization and computational efficiency.
 * [LLVM-MOS version](https://github.com/rumbledethumps/life) - coded for the [experimental LLVM-MOS compiler](https://github.com/picocomputer/vscode-llvm-mos)
