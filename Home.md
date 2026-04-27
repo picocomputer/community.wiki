@@ -17,12 +17,28 @@ Let's start this wiki with a list of software and hardware projects. Add yours h
 
 [Space Raiders - tribute to Space Invaders](https://github.com/marklinebaugh/RP6502-Space-Raiders)
 
-[RP Mega Super Fighter](https://github.com/orgs/picocomputer/discussions/158)  - 2D Space Shooter
+[RP Mega Super Fighter](https://github.com/jasonfrowe/RPMegaFighter8)  - 2D Space Shooter
 
-[Mega Chopper](https://github.com/orgs/picocomputer/discussions/160) - Choplifter variant
+[Mega Chopper](https://github.com/jasonfrowe/RPMegaChopper) - Choplifter variant
+
+[Sopwith](https://github.com/jasonfrowe/RPSopwith) - Port of the DOS classic 
+
+[Cosmic Ark](https://github.com/jasonfrowe/RP6502-Cosmic-Arc) - Cosmic Ark for the Picocomputer
+
+[Star Hopper](https://github.com/jasonfrowe/RPDemo) - Star Hopper: 2D Space shooter 
+
+[RP Mega Racer](https://github.com/jasonfrowe/RPMegaRacer) - Top down Racing game.
+
+[RP Mega Raider](https://github.com/jasonfrowe/RPMegaRaider) - 2D Plat former / Maze game.
 
 # Applications
 [TE - ASCII Text Editor for the RP6502](https://github.com/orgs/picocomputer/discussions/96)
+
+[RP Tracker](https://github.com/jasonfrowe/RPTracker) - Tracker for the Picocomputer OPL2 
+
+[Music Time](https://github.com/jasonfrowe/RP6502_MusicTime) - OPL2 VGM player
+
+[Movie Time](https://github.com/jasonfrowe/MovieTime6502) - Movie player and video encoder tools for the Picocomputer
 
 # BASIC
 [Lee Davison's Enhanced BASIC](https://github.com/picocomputer/ehbasic)
