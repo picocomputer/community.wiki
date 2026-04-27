@@ -17,7 +17,7 @@ Let's start this wiki with a list of software and hardware projects. Add yours h
 
 [Space Raiders - tribute to Space Invaders](https://github.com/marklinebaugh/RP6502-Space-Raiders)
 
-[RP Mega Super Fighter](https://github.com/jasonfrowe/RPMegaFighter8)  - 2D Space Shooter
+[RP Mega Super Fighter](https://github.com/jasonfrowe/RPMegaFighter)  - 2D Space Shooter
 
 [Mega Chopper](https://github.com/jasonfrowe/RPMegaChopper) - Choplifter variant
 
